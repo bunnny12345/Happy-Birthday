@@ -40,7 +40,7 @@ import selfieWithpugi from '../assets/funny pics of u/selfieWithpugi.jpeg';
 import sittingOnFLoor from '../assets/funny pics of u/sittingOnFLoor.jpeg';
 import VcSS from '../assets/funny pics of u/VcSS.jpeg';
 import PUGiVideo from '../assets/funny pics of u/PUGiVideo.mp4';
-import bunny from '../assets/things u gave me/bunny.jpeg';
+import bunny from '../assets/things u gave me/Bunny.jpeg';
 import BunnyAndFootball from '../assets/things u gave me/BunnyAndFootball.jpeg';
 import evilEyesOff from '../assets/things u gave me/evilEyesOff.jpeg';
 import hanky from '../assets/things u gave me/hanky.jpeg';
